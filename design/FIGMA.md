@@ -25,6 +25,20 @@ Code Connect templates for rows 4 to 6 are in `src/sentinel/*.figma.ts`. They ar
 3. New screen: add a row to the table above, with its Figma node and code file.
 4. Token changes: update `src/theme/tokens.ts` and the matching variables in Figma together.
 
+## Designer and developer simulation
+
+One Figma file, two pages:
+
+- **Page 1** (`0:1`): the designer's frames. Designer edits here.
+- **Dev preview** (`10:2`): developer pushes land here, so they never overwrite the designer's frames.
+
+Branches:
+
+- `design/official-recalls`: designer's code changes (pulled from Figma).
+- `dev/official-recalls`: developer's code changes (pushed to Figma's Dev preview page).
+
+Merge both into `claude-test` through a pull request.
+
 ## Notes
 
 - Sample recall data in screen 2 comes from the Tubby Tots Fizzy Flask row in the toy recalls CSV at the repo root. Review text in screen 3 is placeholder copy, not real reviews.
