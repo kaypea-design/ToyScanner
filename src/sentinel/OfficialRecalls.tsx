@@ -32,7 +32,7 @@ const RECALLS: Recall[] = [
 
 export function OfficialRecalls() {
   return (
-    <div className="bg-background text-on-surface font-body min-h-screen">
+    <div className="bg-[#2563eb] text-on-surface font-body min-h-screen">
       <header className="fixed top-0 w-full z-50 bg-[#fbf9f6]/80 backdrop-blur-md border-b border-[#051842]/10 shadow-sm">
         <div className="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
           <div className="flex items-center gap-4">
