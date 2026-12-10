@@ -1,0 +1,20 @@
+# ============================================================
+# Greenlight — Supabase Project Configuration
+# ============================================================
+# Docs: https://supabase.com/docs/guides/local-development/cli/config
+
+[project]
+id = "pnitblowltvdhppldbzl"
+
+# ── Edge Function schedules ───────────────────────────────────────────────────
+# Both functions run daily at 6:00 AM UTC.
+# After deploying, the schedule activates automatically on Supabase's platform.
+# You can also invoke manually:
+#   supabase functions invoke sync-cpsc --no-verify-jwt
+#   supabase functions invoke sync-health-canada --no-verify-jwt
+
+[functions.sync-cpsc]
+schedule = "0 6 * * *"
+
+[functions.sync-health-canada]
+schedule = "0 6 * * *"
